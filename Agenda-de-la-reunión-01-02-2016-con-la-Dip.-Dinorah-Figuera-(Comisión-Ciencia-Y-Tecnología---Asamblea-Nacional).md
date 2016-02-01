@@ -29,12 +29,12 @@ A raíz de la apertura de la Dip. Figuera a reunirse con la comunidad, esta se o
 ## Objetivos propuestos
 Bajo el entendido de que esta reunión representa un primer contacto con la nueva Asamblea Nacional, que inició su período el 5 de enero del 2016, y dado el contexto con el cual se generó este contacto, se establecen estos objetivos mínimos a alcanzar:
 
-*Afianzar los espacios que la Comunidad del Software Libre en Venezuela ha alcanzado en la Asamblea Nacional a raíz de la discusión de las diferentes iniciativas de Ley por la Asamblea Nacional en sus anteriores períodos, y en lo particular por su activa participación en la discusión de la Ley de Infogobierno.
+* Afianzar los espacios que la Comunidad del Software Libre en Venezuela ha alcanzado en la Asamblea Nacional a raíz de la discusión de las diferentes iniciativas de Ley por la Asamblea Nacional en sus anteriores períodos, y en lo particular por su activa participación en la discusión de la Ley de Infogobierno.
 
-*Escuchar de primera mano la posición de la Comisión Permanente de Ciencia y Tecnología acerca del modelo de Software Libre y de la Ley de Infogobierno y su implementación actual.
+* Escuchar de primera mano la posición de la Comisión Permanente de Ciencia y Tecnología acerca del modelo de Software Libre y de la Ley de Infogobierno y su implementación actual.
 
-*Garantizar que la Comunidad de Software Libre sea un inerlocutor legítimo y participante en cualquier discusión acerca del marco regulatorio de las Tecnologías de Información en Venezuela que a bien tenga la Comisión Permanente de Ciencia y Tecnología en adelantar durante este período legislativo
+* Garantizar que la Comunidad de Software Libre sea un inerlocutor legítimo y participante en cualquier discusión acerca del marco regulatorio de las Tecnologías de Información en Venezuela que a bien tenga la Comisión Permanente de Ciencia y Tecnología en adelantar durante este período legislativo
 
-*Dar respuesta pública y oportuna a aquellos planteamientos, en nuestro parecer errados, realizados por la Alcaldía de Valencia y un grupo de académicos indeterminados ante la Comisión Permanente de Ciencia y Tecnología.
+* Dar respuesta pública y oportuna a aquellos planteamientos, en nuestro parecer errados, realizados por la Alcaldía de Valencia y un grupo de académicos indeterminados ante la Comisión Permanente de Ciencia y Tecnología.
 
-*Poner a la orden de la Comisión Permanente de Ciencia y Tecnología el esfuerzo voluntario de la Comunidad del Software Libre en Venezuela para todas aquellas actividades que se requieran para informar a los distintos Diputados acerca del Software Libre, sus ventajas, la historia en Venezuela, sus éxitos y sus obstáculos. De igual forma ofrecer los esfuerzos de la Comunidad del Software Libre para el coadyuvar en el cumplimiento de la Ley de Infogobierno
+* Poner a la orden de la Comisión Permanente de Ciencia y Tecnología el esfuerzo voluntario de la Comunidad del Software Libre en Venezuela para todas aquellas actividades que se requieran para informar a los distintos Diputados acerca del Software Libre, sus ventajas, la historia en Venezuela, sus éxitos y sus obstáculos. De igual forma ofrecer los esfuerzos de la Comunidad del Software Libre para el coadyuvar en el cumplimiento de la Ley de Infogobierno
