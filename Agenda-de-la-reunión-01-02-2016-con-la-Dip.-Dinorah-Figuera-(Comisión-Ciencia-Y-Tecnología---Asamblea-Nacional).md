@@ -19,12 +19,12 @@ Ante estas expresiones, miembros de la Comunidad de Software Libre en Venezuela 
 ## Acciones
 A raíz de la apertura de la Dip. Figuera a reunirse con la comunidad, esta se organizó y se conformaron diversos canales de discusión para recoger la opinión general de los participantes (132 al momento de escribir esta entrada) acerca de los puntos a tratar en esa reunión y elegir a unos representantes para que asistan a la reunión. De la discusión y aportes queda documentado en este repositorio lo aportado por cada persona y se eligió un grupo heterogéneo y diverso para asistir a la reunión, conformado por:
 
-*Nerissa Aguilera
-*Luis Martinez
-*José Subero
-*Carlos González Rico
-*José Alexis Ramirez Anteliz
-*Hector Colina 
+* Nerissa Aguilera
+* Luis Martínez
+* José Subero
+* Carlos González Rico
+* José Alexis Ramirez Anteliz
+* Hector Colina 
 
 ## Objetivos propuestos
 Bajo el entendido de que esta reunión representa un primer contacto con la nueva Asamblea Nacional, que inició su período el 5 de enero del 2016, y dado el contexto con el cual se generó este contacto, se establecen estos objetivos mínimos a alcanzar:
