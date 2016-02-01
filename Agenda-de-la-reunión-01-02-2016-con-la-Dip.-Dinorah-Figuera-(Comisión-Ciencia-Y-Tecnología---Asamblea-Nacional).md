@@ -33,7 +33,7 @@ Bajo el entendido de que esta reunión representa un primer contacto con la nuev
 
 * Escuchar de primera mano la posición de la Comisión Permanente de Ciencia y Tecnología acerca del modelo de Software Libre y de la Ley de Infogobierno y su implementación actual.
 
-* Garantizar que la Comunidad de Software Libre sea un inerlocutor legítimo y participante en cualquier discusión acerca del marco regulatorio de las Tecnologías de Información en Venezuela que a bien tenga la Comisión Permanente de Ciencia y Tecnología en adelantar durante este período legislativo
+* Garantizar que la Comunidad de Software Libre sea un interlocutor legítimo y participante en cualquier discusión acerca del marco regulatorio de las Tecnologías de Información en Venezuela que a bien tenga la Comisión Permanente de Ciencia y Tecnología en adelantar durante este período legislativo
 
 * Dar respuesta pública y oportuna a aquellos planteamientos, en nuestro parecer errados, realizados por la Alcaldía de Valencia y un grupo de académicos indeterminados ante la Comisión Permanente de Ciencia y Tecnología.
 
